@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Hi, I'm Gabriel Munk. I'm a student at Cornell University studing Mechaical Engineering. I am an Airframe Engineer in CUAir, where I have designed the winglets for our 2025-2026 aircraft: Hermes, and the wing to fuse joint for the 2026-2027 aircraft: Hermes v2. I am proficient with SolidWorks and Ansys Finite Element Analysis. I am currently looking for an internship for the summer of 2027. 
